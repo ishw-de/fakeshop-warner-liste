@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T13:06:57.275Z",
+  "generatedAt": "2026-11-29T13:28:55.275Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28254,
+  "count": 28255,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -6452,6 +6452,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-05-05"
+    },
+    {
+      "domain": "anhaengerliebe.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-10-08",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "anhaengerneue.com",
@@ -186152,11 +186160,9 @@
     {
       "domain": "vircominfo.de",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-05-07",
-      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
+      "listedSince": "2026-06-02"
     },
     {
       "domain": "virdos.de",
