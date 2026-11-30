@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T13:28:55.275Z",
+  "generatedAt": "2026-11-30T15:30:02.703Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28255,
+  "count": 28254,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -6452,14 +6452,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-05-05"
-    },
-    {
-      "domain": "anhaengerliebe.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-08",
-      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "anhaengerneue.com",
@@ -18449,7 +18441,8 @@
     {
       "domain": "bicostore.com",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "trustedshops.de"
       ],
       "listedSince": "2026-11-04"
     },
@@ -160702,9 +160695,11 @@
     {
       "domain": "solidewaren.com",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-11-02"
+      "listedSince": "2026-08-14",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei solidewaren.com um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "solidish.top",
