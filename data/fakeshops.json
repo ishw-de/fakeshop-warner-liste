@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T13:26:37.213Z",
+  "generatedAt": "2026-12-06T13:33:06.114Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28375,
+  "count": 28374,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -7592,9 +7592,11 @@
       "domain": "apertino-shop.de",
       "sources": [
         "watchlist-internet.at",
-        "trustedshops.de"
+        "trustedshops.de",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-06-26"
+      "listedSince": "2026-06-12",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "apexmaquinariaindustrial.com",
@@ -45275,11 +45277,9 @@
     {
       "domain": "dwellgallery.com",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-05-05",
-      "note": "Die Verbraucherzentrale warnt vor dwellgallery.com."
+      "listedSince": "2026-05-05"
     },
     {
       "domain": "dwellglory.com",
@@ -50602,14 +50602,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
-    },
-    {
-      "domain": "escobike.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei escobike.shop um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "escooterweltt.de",
@@ -161331,9 +161323,11 @@
     {
       "domain": "solidewaren.com",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-11-02"
+      "listedSince": "2026-08-14",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei solidewaren.com um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "solidish.top",
