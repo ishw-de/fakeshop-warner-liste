@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T13:33:06.114Z",
+  "generatedAt": "2026-12-07T15:20:49.206Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28374,
+  "count": 28375,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -50602,6 +50602,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "escobike.shop",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-10-16",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei escobike.shop um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "escooterweltt.de",
@@ -103915,11 +103923,9 @@
     {
       "domain": "mahroboterhaus.myshopify.com",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-05-28",
-      "note": "Die Verbraucherzentrale warnt vor mahroboterhaus.myshopify.com."
+      "listedSince": "2026-05-29"
     },
     {
       "domain": "mahsooni.shop",
