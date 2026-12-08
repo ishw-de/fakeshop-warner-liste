@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T15:20:49.206Z",
+  "generatedAt": "2026-12-08T15:37:45.900Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28375,
+  "count": 28431,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -1975,6 +1975,13 @@
       "listedSince": "2026-10-27"
     },
     {
+      "domain": "adl.kwfjs.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "adl.lreubk.shop",
       "sources": [
         "watchlist-internet.at"
@@ -3364,6 +3371,13 @@
       "listedSince": "2026-05-06"
     },
     {
+      "domain": "airsoftgearshop.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "airtechohair.de",
       "sources": [
         "watchlist-internet.at"
@@ -4472,14 +4486,6 @@
       "listedSince": "2022-04-19"
     },
     {
-      "domain": "allergocover.care",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Im Webshop allergocover.care finden Milbenallergiker Bezüge für Bettzeug und Matratze, die vor Haustaubmilden schützen sollen. Vorsicht, das Impressum gibt Vollständigkeit vor. Es gibt zwar ein Kontaktformular und eine Mailadresse, aber keine Telefonnummer. Unter der angegebenen HRA Nummer findet man keinen Eintrag, und auch die angegebene Postanschrift scheint fraglich zu sein. Tatsächlich kann man nur vorab per Überweisung bezahlen, obwohl eine Bezahlung per Rechnung nach Erhalt der Ware versprochen wird."
-    },
-    {
       "domain": "allerleitrendshop.de",
       "sources": [
         "watchlist-internet.at"
@@ -5136,6 +5142,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "alphicos.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "alpinamalende.com",
@@ -5864,6 +5877,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-05-16"
+    },
+    {
+      "domain": "amsanda.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "amsterdamout.store",
@@ -10445,6 +10465,13 @@
       "listedSince": "2023-08-08"
     },
     {
+      "domain": "atainerservice.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "ataraxy.bike",
       "sources": [
         "watchlist-internet.at"
@@ -11139,6 +11166,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-05-19"
+    },
+    {
+      "domain": "ausdemhaeuschen-garbsen.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
     },
     {
       "domain": "ausgabetag.com",
@@ -15170,6 +15205,13 @@
       "listedSince": "2026-05-12"
     },
     {
+      "domain": "bauwagen-vermietungs-service-gmbh.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "bauwerkhaus.com",
       "sources": [
         "watchlist-internet.at"
@@ -16817,14 +16859,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-11-08"
-    },
-    {
-      "domain": "bergmann-outdoor.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Auf der Website bergmann-outdoor.com kann man Wander-, Kletter- und Campingausrüstung zu vermeintlichen Schnäppchenpreisen erwerben. Reiseführen und Karten werden zu höheren Preisen als die Buchpreisbindung es erlaubt angeboten. Vorsicht, das Impressum scheint auf den ersten Blick in Ordnung zu sein, so ist zum Beispiel die Telefonnummer ungültig, auch die angegebene Postanschrift scheint fraglich."
     },
     {
       "domain": "bergmann.com",
@@ -23600,6 +23634,14 @@
       "note": "Der Fakeshop-Finder warnt vor brennholzbredemeier.com. Schauen Sie sich die Warnung im Detail an."
     },
     {
+      "domain": "brennholzdesign-hendungen.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
+    },
+    {
       "domain": "brennholzdirekt.com",
       "sources": [
         "watchlist-internet.at"
@@ -23712,14 +23754,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-09-06"
-    },
-    {
-      "domain": "brennholzprofipretzl.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Der Fakeshop-Finder warnt vor brennholzprofipretzl.de. Schauen Sie sich die Warnung im Detail an."
     },
     {
       "domain": "brennholzrobinio.com",
@@ -24792,14 +24826,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-11-03"
-    },
-    {
-      "domain": "buchlaterne.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Im Online-Shop buchlaterne.de kann man kleine Laternen erwerben zur Dekoration von Bücherregalen."
     },
     {
       "domain": "buchnergmbh.com",
@@ -27018,14 +27044,6 @@
       "listedSince": "2026-11-04"
     },
     {
-      "domain": "campusfahrradergmbh.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Der Fakeshop-Finder warnt vor campusfahrradergmbh.de. Schauen Sie sich die Warnung im Detail an."
-    },
-    {
       "domain": "campwholesale.store",
       "sources": [
         "watchlist-internet.at"
@@ -27437,6 +27455,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-06-17"
+    },
+    {
+      "domain": "cardelune.at",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "cardetergent.com",
@@ -29479,6 +29504,13 @@
       "listedSince": "2021-02-19"
     },
     {
+      "domain": "charlotte-tilbury.at",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "charlottetilbury-de.com",
       "sources": [
         "watchlist-internet.at"
@@ -30548,6 +30580,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-16"
+    },
+    {
+      "domain": "chippermax.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "chippewa--boots.com",
@@ -36575,14 +36614,6 @@
       "listedSince": "2023-09-06"
     },
     {
-      "domain": "daily-outfit.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Der Fakeshop-Finder warnt vor daily-outfit.de. Schauen Sie sich die Warnung im Detail an."
-    },
-    {
       "domain": "dailyforu.com",
       "sources": [
         "watchlist-internet.at"
@@ -37721,6 +37752,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-08-06"
+    },
+    {
+      "domain": "de-sachwerk.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "de-schmuckens.com",
@@ -39669,6 +39707,13 @@
       "listedSince": "2026-11-04"
     },
     {
+      "domain": "depot-official-store.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "depot-official.com",
       "sources": [
         "watchlist-internet.at"
@@ -40495,6 +40540,13 @@
       "listedSince": "2026-08-18"
     },
     {
+      "domain": "deutschoutfit.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "deutschtool.com",
       "sources": [
         "watchlist-internet.at"
@@ -40922,6 +40974,13 @@
       "listedSince": "2026-06-06"
     },
     {
+      "domain": "dicegamezone.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "dicha-anhaenger.com",
       "sources": [
         "watchlist-internet.at",
@@ -41019,14 +41078,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
-    },
-    {
-      "domain": "dieameisenmaler.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei dieameisenmaler.com um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "diecoflow.com",
@@ -44630,6 +44681,13 @@
       "listedSince": "2021-12-23"
     },
     {
+      "domain": "druckerbedar.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "drugeo.to",
       "sources": [
         "watchlist-internet.at"
@@ -44923,6 +44981,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-09-14"
+    },
+    {
+      "domain": "duftmond.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "duftraum.shop",
@@ -45998,6 +46063,13 @@
       "note": "Der Fakeshop-Finder warnt vor ebikeprofi24.de. Schauen Sie sich die Warnung im Detail an."
     },
     {
+      "domain": "ebikeseu.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "ebikesgeschaft.com",
       "sources": [
         "watchlist-internet.at"
@@ -46675,6 +46747,13 @@
       "listedSince": "2026-11-23"
     },
     {
+      "domain": "edeltropfen-at.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "edenetimtv.com",
       "sources": [
         "watchlist-internet.at"
@@ -47150,14 +47229,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-02-25"
-    },
-    {
-      "domain": "eg-tradeshop.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Der Fakeshop-Finder warnt vor eg-tradeshop.com. Schauen Sie sich die Warnung im Detail an."
     },
     {
       "domain": "egajeevz.shop",
@@ -48970,6 +49041,13 @@
       "listedSince": "2025-08-19"
     },
     {
+      "domain": "elyvella.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "emailboutique.de",
       "sources": [
         "watchlist-internet.at"
@@ -50602,14 +50680,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
-    },
-    {
-      "domain": "escobike.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-16",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei escobike.shop um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "escooterweltt.de",
@@ -52643,6 +52713,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-11-03"
+    },
+    {
+      "domain": "export24-shop.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
     },
     {
       "domain": "exportbtp.com",
@@ -61121,6 +61199,13 @@
       "listedSince": "2026-09-04"
     },
     {
+      "domain": "fugglers.at",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "fugit.top",
       "sources": [
         "watchlist-internet.at"
@@ -65447,6 +65532,13 @@
       "listedSince": "2025-09-20"
     },
     {
+      "domain": "germanywear.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "germins.de",
       "sources": [
         "watchlist-internet.at"
@@ -65564,6 +65656,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-07-10"
+    },
+    {
+      "domain": "gesichtsmesser.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "gesichtsockende.shop",
@@ -69872,6 +69971,13 @@
       "listedSince": "2026-02-07"
     },
     {
+      "domain": "groupetivoli.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "groupinpolitics.top",
       "sources": [
         "watchlist-internet.at"
@@ -70707,6 +70813,13 @@
       "listedSince": "2026-04-08"
     },
     {
+      "domain": "gutrasol.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "gutscheingarten24.de",
       "sources": [
         "watchlist-internet.at"
@@ -71281,13 +71394,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
-    },
-    {
-      "domain": "hahaiamandy.com",
-      "sources": [
-        "watchlist-internet.at"
-      ],
-      "listedSince": "2022-03-08"
     },
     {
       "domain": "hahalandsale.shop",
@@ -72500,6 +72606,13 @@
       "listedSince": "2026-05-05"
     },
     {
+      "domain": "hardwaretoolzone.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "hardwarewelt.com",
       "sources": [
         "watchlist-internet.at"
@@ -72582,6 +72695,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-08-10"
+    },
+    {
+      "domain": "harmonyalmbienteoutlet.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "harmonyalmbienteoutlet.shop",
@@ -77855,6 +77975,13 @@
       "listedSince": "2023-11-03"
     },
     {
+      "domain": "holzofensauna.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "holzparadise.at",
       "sources": [
         "watchlist-internet.at"
@@ -77903,6 +78030,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "holzspielzeugbillig.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "holzundwerkzeug-bestequalitat.de",
@@ -78226,6 +78360,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "homegametabletennis.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "homeglobalviews.com",
@@ -83634,6 +83775,13 @@
       "listedSince": "2022-05-17"
     },
     {
+      "domain": "irmeeshop.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "irmgard-uthoff.de",
       "sources": [
         "watchlist-internet.at"
@@ -85819,6 +85967,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-06-29"
+    },
+    {
+      "domain": "jixmkuwb.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "jjjbeqgj.shop",
@@ -88189,6 +88344,14 @@
       "listedSince": "2026-11-25"
     },
     {
+      "domain": "kaminholzliebe.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
+    },
+    {
       "domain": "kaminj.top",
       "sources": [
         "watchlist-internet.at"
@@ -90126,6 +90289,13 @@
       "note": "Die Verbraucherzentrale warnt vor kfzdaten24.de."
     },
     {
+      "domain": "kfzkompressor.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "kfzteile-brinkmann.shop",
       "sources": [
         "watchlist-internet.at"
@@ -91939,6 +92109,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "kleinaberfein-jessi.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
     },
     {
       "domain": "kleincodiert.at",
@@ -94386,6 +94564,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-05-08"
+    },
+    {
+      "domain": "kuechenmesserfuerjedenschnitt.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "kuechesale.com",
@@ -101520,6 +101705,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "lorcliff.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "lori24.de",
@@ -121651,6 +121843,13 @@
       "listedSince": "2026-10-09"
     },
     {
+      "domain": "nyzora.me",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "nzbujlphlo.site",
       "sources": [
         "watchlist-internet.at"
@@ -127813,6 +128012,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-05-25"
+    },
+    {
+      "domain": "ottopal-lottner.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "ottoversand-at.com",
@@ -137522,11 +137728,9 @@
     {
       "domain": "profibrennde.com",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-05-07",
-      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
+      "listedSince": "2026-06-12"
     },
     {
       "domain": "profiersatzteile.com",
@@ -140295,6 +140499,14 @@
       "listedSince": "2023-04-12"
     },
     {
+      "domain": "rabbce.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
+    },
+    {
       "domain": "rabe-autoreifen.com",
       "sources": [
         "watchlist-internet.at"
@@ -140683,6 +140895,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-01-16"
+    },
+    {
+      "domain": "radteilewahl.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "radtke-reifen.com",
@@ -141511,6 +141730,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-11-25"
+    },
+    {
+      "domain": "rayamagic.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "rayanmhanaoui.com",
@@ -145903,6 +146129,13 @@
       "listedSince": "2024-06-05"
     },
     {
+      "domain": "rixie-kauf.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "riyusa.com",
       "sources": [
         "watchlist-internet.at"
@@ -146736,6 +146969,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "rollklima.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "rollladenjalousie.com",
@@ -152003,6 +152243,13 @@
       "listedSince": "2024-08-21"
     },
     {
+      "domain": "schco.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "schedule73parts.shop",
       "sources": [
         "watchlist-internet.at"
@@ -153985,6 +154232,13 @@
       "listedSince": "2025-08-21"
     },
     {
+      "domain": "seifenprofi.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "seifenstaender.at",
       "sources": [
         "watchlist-internet.at"
@@ -154144,6 +154398,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-02-18"
+    },
+    {
+      "domain": "selfsurprise-bremen.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Die Verbraucherzentrale warnt vor selfsurprise-bremen.de."
     },
     {
       "domain": "sell-sportskit.com",
@@ -158720,6 +158982,14 @@
       "listedSince": "2024-05-24"
     },
     {
+      "domain": "sistersfashionstyle.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
+    },
+    {
       "domain": "sitap.at",
       "sources": [
         "watchlist-internet.at"
@@ -160233,6 +160503,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-11-21"
+    },
+    {
+      "domain": "snazzyfabric.online",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "snckhor-materiaux.com",
@@ -162121,6 +162398,13 @@
       "listedSince": "2026-11-04"
     },
     {
+      "domain": "spaetburgund.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "spakiertsen.de",
       "sources": [
         "watchlist-internet.at"
@@ -162546,6 +162830,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-07-27"
+    },
+    {
+      "domain": "spielfreud.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "spielmobil-ottocar.de",
@@ -172555,6 +172846,13 @@
       "listedSince": "2022-11-08"
     },
     {
+      "domain": "thedailykosmetik.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "thedcshoes.com",
       "sources": [
         "watchlist-internet.at"
@@ -177360,6 +177658,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-05-24"
+    },
+    {
+      "domain": "torivano.shop",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Fake-Shops wie torivano.shop liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "tormiister24.shop",
@@ -184074,6 +184380,14 @@
       "note": "Es liegen Erkenntnisse vor, dass es sich bei vanessamaishop.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
+      "domain": "vanessas-kreativstueble.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei vanessas-kreativstueble.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
+    },
+    {
       "domain": "vangoghnetherlands.pro",
       "sources": [
         "watchlist-internet.at"
@@ -184240,6 +184554,20 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-07-23"
+    },
+    {
+      "domain": "vapepie-austria.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
+      "domain": "vapepie-oesterreich.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "vapeweltde.com",
@@ -185085,6 +185413,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-05-24"
+    },
+    {
+      "domain": "veltana.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "velvetparfumde.com",
@@ -186489,6 +186824,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-04-27"
+    },
+    {
+      "domain": "villawuffgmbh.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-07",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
     },
     {
       "domain": "villeroy-outlets.shop",
@@ -187938,11 +188281,9 @@
     {
       "domain": "voglbaugeschaftgmbh.de",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-05-28",
-      "note": "Der Fakeshop-Finder warnt vor voglbaugeschaftgmbh.de. Schauen Sie sich die Warnung im Detail an."
+      "listedSince": "2026-06-02"
     },
     {
       "domain": "vogtlandmakler.de",
@@ -189014,6 +189355,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-09-14"
+    },
+    {
+      "domain": "vueltadistribution.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "vuisdj.sho",
@@ -191360,6 +191708,13 @@
       "listedSince": "2025-07-11"
     },
     {
+      "domain": "weinkraft.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "weinlandhub.com",
       "sources": [
         "watchlist-internet.at",
@@ -191811,6 +192166,13 @@
       "listedSince": "2026-11-25"
     },
     {
+      "domain": "werkbaustoffe.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "werkbedarf24.de",
       "sources": [
         "watchlist-internet.at"
@@ -192137,6 +192499,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-25"
+    },
+    {
+      "domain": "werkzeugkoenig.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "werkzeugland.com",
@@ -193669,6 +194038,13 @@
       "listedSince": "2026-11-04"
     },
     {
+      "domain": "wissensspiel.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
+    },
+    {
       "domain": "wistwing.com",
       "sources": [
         "watchlist-internet.at"
@@ -193921,6 +194297,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-10-18"
+    },
+    {
+      "domain": "wohnaccessoireskaufen.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "wohndasign.com",
@@ -198047,6 +198430,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-07-27"
+    },
+    {
+      "domain": "zenvoraki.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-07"
     },
     {
       "domain": "zeppeespadrillas.com",
