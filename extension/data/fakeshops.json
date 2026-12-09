@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T15:37:45.900Z",
+  "generatedAt": "2026-12-09T18:03:41.038Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28431,
+  "count": 28436,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -11456,6 +11456,14 @@
       "listedSince": "2026-06-12"
     },
     {
+      "domain": "autohn.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-08",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei autohn.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
+    },
+    {
       "domain": "autohobby.at",
       "sources": [
         "watchlist-internet.at"
@@ -12379,6 +12387,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-07-16"
+    },
+    {
+      "domain": "avitus-partners.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-08",
+      "note": "Fake-Shops wie avitus-partners.de liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "avocat-selosse.fr",
@@ -23474,6 +23490,14 @@
       "listedSince": "2023-11-03"
     },
     {
+      "domain": "bremfeldkredit-kredit.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-08",
+      "note": "Der Fakeshop-Finder warnt vor bremfeldkredit-kredit.de. Schauen Sie sich die Warnung im Detail an."
+    },
+    {
       "domain": "bremsscheibende.com",
       "sources": [
         "watchlist-internet.at"
@@ -34413,11 +34437,9 @@
       "domain": "cosmictower.ch",
       "sources": [
         "watchlist-internet.at",
-        "trustedshops.de",
-        "verbraucherzentrale.de"
+        "trustedshops.de"
       ],
-      "listedSince": "2026-09-14",
-      "note": "Fake-Shops wie cosmictower.ch liefern nicht oder es kommt nur minderwertige Ware."
+      "listedSince": "2026-09-14"
     },
     {
       "domain": "cosmokin.top",
@@ -70106,11 +70128,9 @@
     {
       "domain": "gruenliva.de",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-09-14",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei gruenliva.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
+      "listedSince": "2026-09-14"
     },
     {
       "domain": "gruenstark.de",
@@ -88493,6 +88513,14 @@
       "note": "Die Verbraucherzentrale warnt vor kanzlei-owl.com."
     },
     {
+      "domain": "kanzlei-rinke.net",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-08",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei kanzlei-rinke.net um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
+    },
+    {
       "domain": "kanzleiklaus.de",
       "sources": [
         "watchlist-internet.at"
@@ -94141,6 +94169,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-11-15"
+    },
+    {
+      "domain": "kristallwald.business",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
     },
     {
       "domain": "kristenelwell.com",
@@ -133428,11 +133463,9 @@
     {
       "domain": "philoro.online",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-10-12",
-      "note": "Der Fakeshop-Finder warnt vor philoro.online. Schauen Sie sich die Warnung im Detail an."
+      "listedSince": "2026-10-12"
     },
     {
       "domain": "phixcluthing.com",
@@ -192713,11 +192746,9 @@
     {
       "domain": "westex-handell.de",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-05-08",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei westex-handell.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
+      "listedSince": "2026-05-12"
     },
     {
       "domain": "westfalenmeeris.de",
