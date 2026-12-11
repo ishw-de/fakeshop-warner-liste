@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T19:47:33.531Z",
+  "generatedAt": "2026-12-11T20:58:17.990Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28467,
+  "count": 28494,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -1777,6 +1777,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-05-19"
+    },
+    {
+      "domain": "adenauerofficial.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "adeyagencyf.com",
@@ -3847,6 +3854,13 @@
       "listedSince": "2022-03-15"
     },
     {
+      "domain": "albi-gmbh.at",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "albible.xyz",
       "sources": [
         "watchlist-internet.at"
@@ -5436,6 +5450,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-05-19"
+    },
+    {
+      "domain": "alveahome.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "alyatransports.com",
@@ -11107,14 +11128,6 @@
       "listedSince": "2026-02-11"
     },
     {
-      "domain": "auraverely.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-21",
-      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
-    },
-    {
       "domain": "aureliohandicrafts.shop",
       "sources": [
         "watchlist-internet.at"
@@ -11563,6 +11576,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-12-16"
+    },
+    {
+      "domain": "autopartstoolzone.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "autopflegesets.com",
@@ -14104,6 +14124,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-02-22"
+    },
+    {
+      "domain": "barbestand.boutique",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "barborabatt.com",
@@ -23520,6 +23547,13 @@
       "listedSince": "2026-07-30"
     },
     {
+      "domain": "brennholheyer.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "brennholz-conrady.com",
       "sources": [
         "watchlist-internet.at"
@@ -25673,6 +25707,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "buygearberlin.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "buyhealthandcaremeds.com",
@@ -45045,6 +45086,13 @@
       "listedSince": "2026-11-04"
     },
     {
+      "domain": "duftstern.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "dugoutmugs.shop",
       "sources": [
         "watchlist-internet.at"
@@ -56948,6 +56996,14 @@
       "listedSince": "2023-12-05"
     },
     {
+      "domain": "filstal-forst-ug.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-10",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
+    },
+    {
       "domain": "filthyfragrance.shop",
       "sources": [
         "watchlist-internet.at"
@@ -57555,6 +57611,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-05-26"
+    },
+    {
+      "domain": "fischergroups.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "fischerrabatt.de",
@@ -59668,6 +59731,7 @@
     {
       "domain": "forstbetrieb-rau.de",
       "sources": [
+        "watchlist-internet.at",
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-12-04",
@@ -67422,6 +67486,13 @@
       "listedSince": "2022-11-08"
     },
     {
+      "domain": "glovqamrux.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "glow-garden.com",
       "sources": [
         "watchlist-internet.at"
@@ -68996,6 +69067,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-04-09"
+    },
+    {
+      "domain": "grafikvolt.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "grafosignsv.com",
@@ -76842,6 +76920,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-04"
+    },
+    {
+      "domain": "hlemoris.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "hlene.com",
@@ -94658,6 +94743,13 @@
       "listedSince": "2025-12-16"
     },
     {
+      "domain": "kuchenwerk-store.myshopify.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "kucheshop.com",
       "sources": [
         "watchlist-internet.at"
@@ -108046,6 +108138,13 @@
       "listedSince": "2023-08-03"
     },
     {
+      "domain": "meforys.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "megababiesusade.shop",
       "sources": [
         "watchlist-internet.at"
@@ -112788,6 +112887,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "moflin.net",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "mogati.shop",
       "sources": [
         "watchlist-internet.at"
@@ -115459,6 +115565,13 @@
       "listedSince": "2024-07-16"
     },
     {
+      "domain": "musikzumlernen.pro",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "musiol-garten.de",
       "sources": [
         "watchlist-internet.at"
@@ -115968,6 +116081,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "mykorrhizawurzelkraft.garden",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "myleadcorner.com",
@@ -122833,6 +122953,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-03-03"
+    },
+    {
+      "domain": "ofdmmstp.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "ofen-grill.com",
@@ -130205,6 +130332,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-09-01"
+    },
+    {
+      "domain": "ozengoo.at",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "ozkart.com.au",
@@ -139141,6 +139275,13 @@
       "listedSince": "2024-08-21"
     },
     {
+      "domain": "puregetraenke.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "pureherbnutri.com",
       "sources": [
         "watchlist-internet.at"
@@ -144294,6 +144435,20 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-11-14"
+    },
+    {
+      "domain": "reisenthel-de.eu.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
+      "domain": "reisenthel-de.eu.com:8008",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "reisenthel.de.com",
@@ -155644,6 +155799,13 @@
       "listedSince": "2026-11-02"
     },
     {
+      "domain": "sharkninjaosterreich.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "sharkos.de",
       "sources": [
         "watchlist-internet.at"
@@ -159477,6 +159639,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-01-26"
+    },
+    {
+      "domain": "sjhsaeor.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "sk-rapid.at",
@@ -164051,6 +164220,13 @@
       "listedSince": "2026-04-24"
     },
     {
+      "domain": "sprezzatura-shop.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
+    },
+    {
       "domain": "springalo.myshopify.com",
       "sources": [
         "watchlist-internet.at"
@@ -166097,6 +166273,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-10-07"
+    },
+    {
+      "domain": "store.maveliselo.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "store.miremonta.com",
@@ -187483,6 +187666,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-09-01"
+    },
+    {
+      "domain": "viralsy.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-10"
     },
     {
       "domain": "virandos.de",
