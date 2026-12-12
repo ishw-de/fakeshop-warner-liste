@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T20:58:17.990Z",
+  "generatedAt": "2026-12-12T19:45:01.409Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28494,
+  "count": 28507,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -7633,9 +7633,11 @@
       "domain": "apertino-shop.de",
       "sources": [
         "watchlist-internet.at",
-        "trustedshops.de"
+        "trustedshops.de",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-06-26"
+      "listedSince": "2026-06-12",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "apexmaquinariaindustrial.com",
@@ -22029,6 +22031,13 @@
       "listedSince": "2022-04-02"
     },
     {
+      "domain": "bohnenbasepro.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
+    },
+    {
       "domain": "bohnengold.com",
       "sources": [
         "watchlist-internet.at"
@@ -35294,6 +35303,14 @@
       "listedSince": "2026-02-24"
     },
     {
+      "domain": "crimelawyer.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-11",
+      "note": "Die Verbraucherzentrale warnt vor crimelawyer.de."
+    },
+    {
       "domain": "cringgit.com",
       "sources": [
         "watchlist-internet.at"
@@ -46210,11 +46227,9 @@
     {
       "domain": "ebikezeit-fahrrad.de",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-09-29",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei ebikezeit-fahrrad.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
+      "listedSince": "2026-09-29"
     },
     {
       "domain": "ebikezubehorkauf.com",
@@ -50475,6 +50490,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-08-01"
+    },
+    {
+      "domain": "ergokinder.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-11",
+      "note": "Fake-Shops wie ergokinder.de liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "ergoneers.at",
@@ -66044,6 +66067,14 @@
       "listedSince": "2026-07-27"
     },
     {
+      "domain": "getfuelback.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-11",
+      "note": "Der Fakeshop-Finder warnt vor getfuelback.de. Schauen Sie sich die Warnung im Detail an."
+    },
+    {
       "domain": "getfurnitureabout.com",
       "sources": [
         "watchlist-internet.at"
@@ -66077,6 +66108,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-03-31"
+    },
+    {
+      "domain": "getkasjacks.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
     },
     {
       "domain": "getkibblex.com",
@@ -70936,6 +70974,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-03-02"
+    },
+    {
+      "domain": "gustilider.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
     },
     {
       "domain": "gustorium.top",
@@ -87815,6 +87860,13 @@
       "listedSince": "2021-09-02"
     },
     {
+      "domain": "k2skatesosterreich.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
+    },
+    {
       "domain": "k2skigear.com",
       "sources": [
         "watchlist-internet.at"
@@ -100499,6 +100551,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "liquidationstockdepot.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
     },
     {
       "domain": "liquidationstockz.com",
@@ -147670,6 +147729,14 @@
       "listedSince": "2022-04-05"
     },
     {
+      "domain": "rosenauer-recht.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-11",
+      "note": "Die Verbraucherzentrale warnt vor rosenauer-recht.de."
+    },
+    {
       "domain": "rosenberg-boutique.de",
       "sources": [
         "watchlist-internet.at"
@@ -153808,6 +153875,13 @@
       "listedSince": "2023-10-19"
     },
     {
+      "domain": "schwanthalercomputer.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
+    },
+    {
       "domain": "schwarzeschafo.shop",
       "sources": [
         "watchlist-internet.at"
@@ -155622,6 +155696,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-12-09"
+    },
+    {
+      "domain": "sgelectrics.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
     },
     {
       "domain": "sgpill.com",
@@ -162215,6 +162296,13 @@
       "listedSince": "2026-11-04"
     },
     {
+      "domain": "solstice-shop.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
+    },
+    {
       "domain": "soltect.de",
       "sources": [
         "watchlist-internet.at"
@@ -162687,6 +162775,7 @@
     {
       "domain": "sousaltd.de",
       "sources": [
+        "watchlist-internet.at",
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-11-20",
@@ -162712,6 +162801,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-05-24"
+    },
+    {
+      "domain": "sovennas-en.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
     },
     {
       "domain": "soxberger.at",
@@ -181061,14 +181157,6 @@
       "listedSince": "2026-08-12"
     },
     {
-      "domain": "uaxmncug.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Fake-Shops wie uaxmncug.shop liefern nicht oder es kommt nur minderwertige Ware."
-    },
-    {
       "domain": "ubadindies.top",
       "sources": [
         "watchlist-internet.at"
@@ -184590,6 +184678,13 @@
       "listedSince": "2025-01-14"
     },
     {
+      "domain": "vakuumpack.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
+    },
+    {
       "domain": "valaisimete.com",
       "sources": [
         "watchlist-internet.at"
@@ -185794,6 +185889,13 @@
       "listedSince": "2026-11-16"
     },
     {
+      "domain": "velobunker.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
+    },
+    {
       "domain": "veloclublouhannais.com",
       "sources": [
         "watchlist-internet.at"
@@ -186445,6 +186547,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-01-22"
+    },
+    {
+      "domain": "very-leo.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
     },
     {
       "domain": "verygoodfootwear.com",
@@ -188599,14 +188708,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2021-11-24"
-    },
-    {
-      "domain": "vnpsfyme.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Fake-Shops wie vnpsfyme.shop liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "vnvipshop.com",
@@ -192304,14 +192405,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-04-06"
-    },
-    {
-      "domain": "weldora.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Der Fakeshop-Finder warnt vor weldora.de. Schauen Sie sich die Warnung im Detail an."
     },
     {
       "domain": "wellacooler.com",
@@ -196991,6 +197084,13 @@
       "listedSince": "2023-03-30"
     },
     {
+      "domain": "xxl-euronics.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-11"
+    },
+    {
       "domain": "xxl-handelshaus.de",
       "sources": [
         "watchlist-internet.at"
@@ -199325,14 +199425,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2021-04-27"
-    },
-    {
-      "domain": "znvzhsbw.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Der Fakeshop-Finder warnt vor znvzhsbw.shop. Schauen Sie sich die Warnung im Detail an."
     },
     {
       "domain": "zocdflgy.shop",
