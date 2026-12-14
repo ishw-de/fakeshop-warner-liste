@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T19:12:01.721Z",
+  "generatedAt": "2026-12-14T20:56:23.366Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28507,
+  "count": 28511,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -2099,6 +2099,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2021-12-23"
+    },
+    {
+      "domain": "adobelino.com",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
     },
     {
       "domain": "adocnick.com",
@@ -51014,6 +51021,13 @@
       "listedSince": "2025-03-18"
     },
     {
+      "domain": "esoft24.com",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
+    },
+    {
       "domain": "esoftn.shop",
       "sources": [
         "watchlist-internet.at"
@@ -84919,6 +84933,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-05-26"
+    },
+    {
+      "domain": "izonn.com",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
     },
     {
       "domain": "izxinet.com",
@@ -144580,14 +144601,6 @@
       "listedSince": "2022-10-17"
     },
     {
-      "domain": "reisholz.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-11-18",
-      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
-    },
-    {
       "domain": "reishungers.com",
       "sources": [
         "watchlist-internet.at"
@@ -159005,6 +159018,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-02-06"
+    },
+    {
+      "domain": "sigar-shop.com",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
     },
     {
       "domain": "sigghub.com",
@@ -181155,6 +181175,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-08-12"
+    },
+    {
+      "domain": "uaxmncug.shop",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-10-22",
+      "note": "Fake-Shops wie uaxmncug.shop liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "ubadindies.top",
