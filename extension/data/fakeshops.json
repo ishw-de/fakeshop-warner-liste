@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T00:28:57.714Z",
+  "generatedAt": "2026-12-16T15:31:47.797Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28553,
+  "count": 28579,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -132,6 +132,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-02-28"
+    },
+    {
+      "domain": "1tab.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-15",
+      "note": "Verstoß gegen das Arzneimittelgesetz AMG §73)"
     },
     {
       "domain": "1ticketmarket.com",
@@ -2185,11 +2193,32 @@
       "listedSince": "2022-10-18"
     },
     {
+      "domain": "adriatelekom.cc",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
+      "domain": "adriatelekom.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "adriatelekom.net",
       "sources": [
         "watchlist-internet.at"
       ],
       "listedSince": "2026-10-05"
+    },
+    {
+      "domain": "adriatelekom.org",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "adrienwing.com",
@@ -4386,6 +4415,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "allbaushop.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-15",
+      "note": "Auf der Website allbaushop.com kann man angeblich günstig Baustoffe und Baumaterialien für Haus und Garten bekommen. Auf einer für Fake-Shops typischen unübersichtlichen Anzahl von Seiten werden Haustüren, Epoxidharze, Kinderspielzeuge, Plantschbecken, Motorenöl und Werkzeuge angeboten. Es werden auch Produkte der Firma Epodex GmbH angeboten. Das Unternehmen Epodex verwahrt sich dagegen, dass der Shop ein Vertriebskanal für seine Produkte ist. Vorsicht, ein ordnungsgemäßes Impressum sucht man auf der Website vergebens. Es gibt nur ein Kontaktformular, sodass nicht ersichtlich ist, wer den Online-Shop letztlich betreibt."
     },
     {
       "domain": "allbirdsaustria.com",
@@ -11376,6 +11413,13 @@
       "listedSince": "2026-08-10"
     },
     {
+      "domain": "auto-gear-hub.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "auto-handel.org",
       "sources": [
         "watchlist-internet.at"
@@ -13083,6 +13127,13 @@
       "listedSince": "2022-05-16"
     },
     {
+      "domain": "babyoasen.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "babyone.top",
       "sources": [
         "watchlist-internet.at"
@@ -14429,6 +14480,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "bartglanz.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "barth24.com",
@@ -20620,6 +20678,13 @@
       "listedSince": "2025-08-26"
     },
     {
+      "domain": "birkentannen.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "birkesales.com",
       "sources": [
         "watchlist-internet.at"
@@ -26355,6 +26420,13 @@
       "listedSince": "2022-12-20"
     },
     {
+      "domain": "cabin-comfort-co.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "cable-scheune.com",
       "sources": [
         "watchlist-internet.at"
@@ -27496,6 +27568,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2021-12-28"
+    },
+    {
+      "domain": "car-care-nest.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "car-related.com",
@@ -37377,6 +37456,13 @@
       "listedSince": "2025-04-18"
     },
     {
+      "domain": "dash-drive-gear.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "dashausderjuwelenosterreich.com",
       "sources": [
         "watchlist-internet.at"
@@ -44589,6 +44675,13 @@
       "listedSince": "2026-11-19"
     },
     {
+      "domain": "drive-essentials.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "drivedressy.shop",
       "sources": [
         "watchlist-internet.at"
@@ -46939,6 +47032,14 @@
       "listedSince": "2026-03-07"
     },
     {
+      "domain": "edelmetalle-mond.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-15",
+      "note": "Die Verbraucherzentrale warnt vor edelmetalle-mond.de."
+    },
+    {
       "domain": "edelmetalle-web.de",
       "sources": [
         "verbraucherzentrale.de"
@@ -47852,6 +47953,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-04-04"
+    },
+    {
+      "domain": "eisenwoge.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "eishockeyangebot.com",
@@ -59101,6 +59209,13 @@
       "listedSince": "2022-11-08"
     },
     {
+      "domain": "flottmobilis.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "flow-muzic.de",
       "sources": [
         "watchlist-internet.at"
@@ -60361,7 +60476,7 @@
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-12-03",
-      "note": "Unter franke-kaufhaus.de werden Haushalts- und Küchengeräte, Sportgeräte, Computer und Campingartikel angeboten. Vorsicht, die angegebene Telefonnummer ist nicht erreichbar. Achtung,das Impressum beinhaltet Angaben, einschließlich HRB-Nummer und Postanschrift eines anderen Unternehmens, der Franke Trading UG! Die Franke Trading UG steht mit der Seite franke-kaufhaus.de in keinerlei Verbindung"
+      "note": "Unter franke-kaufhaus.de werden angeblich Haushalts- und Küchengeräte, Sportgeräte, Computer und Campingartikel verkauft. Vorsicht, die angegebene Telefonnummer ist nicht erreichbar. Achtung, das Impressum beinhaltet Angaben, einschließlich HRB-Nummer und Postanschrift eines anderen Unternehmens – der Franke Trading UG. Die Firma Franke Trading UG steht mit der Seite franke-kaufhaus.de in keinerlei Verbindung"
     },
     {
       "domain": "frankefahrrad.de",
@@ -64746,9 +64861,11 @@
     {
       "domain": "gartenvero.myshopify.com",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-12-04"
+      "listedSince": "2026-12-04",
+      "note": "Über die Seite gartenvero.myshopify.com werden angeblich Gerätschaften des Unternehmens Makita und Holzregale zu günstigen Preisen verkauft. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens. Es gibt eine fragliche Postadresse, eine ungültige Telefonnummer und nur eine Mail-Adresse. Es wird nicht ersichtlich, wer den Online-Shop wirklich betreibt."
     },
     {
       "domain": "gartenweltdeutsch.com",
@@ -67975,6 +68092,13 @@
       "listedSince": "2022-04-19"
     },
     {
+      "domain": "godestue.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "godfashionable.com",
       "sources": [
         "watchlist-internet.at"
@@ -69561,6 +69685,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-05-21"
+    },
+    {
+      "domain": "greentuningde.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "greenvillage-online.de",
@@ -73735,6 +73866,13 @@
       "listedSince": "2026-06-12"
     },
     {
+      "domain": "hautpflege-experte.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "hauusmarkt.myshopify.com",
       "sources": [
         "verbraucherzentrale.de"
@@ -74225,7 +74363,7 @@
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-12-03",
-      "note": "Auf der Seite heckmeist.shop werden Kamine, Brennstoffe, Kaminzubehör, Wallboxen und Haushaltsgeräte zu vermeintlichen günstigen Preisen angeboten. Vorsicht, das Impressum ist unvollständig. So ist die Telefonnummer nicht vergeben, eine Handelsregisternummer wird nicht aufgeführt. Ob die angegebene Postanschrift richtig ist, muss bezweifelt werden."
+      "note": "Auf der Seite heckmeist.shop werden Kamine, Brennstoffe, Kaminzubehör, Wallboxen und Haushaltsgeräte zu vermeintlich günstigen Preisen angeboten. Vorsicht, das Impressum ist unvollständig. Die Telefonnummer ist nicht vergeben, eine Handelsregisternummer wird nicht aufgeführt. Ob die angegebene Postanschrift richtig ist, kann bezweifelt werden."
     },
     {
       "domain": "hectorbest.com",
@@ -82103,6 +82241,13 @@
       "listedSince": "2024-05-21"
     },
     {
+      "domain": "idvancedclinicals.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "iedustars.com",
       "sources": [
         "watchlist-internet.at"
@@ -88427,6 +88572,14 @@
       "note": "Fake-Shops wie kahla-official.com liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
+      "domain": "kahlade.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-15",
+      "note": "Auf der Website kahlade.com wird angeblich extrem günstig Geschirr und Porzellan angeboten. Vorsicht, es gibt kein ordnungsgemäßes Impressum, nur eine Mail-Adresse, sodass nicht ersichtlich ist, wer den Online-Shop tatsächlich betreibt. Zahlung nur per Kreditkarte möglich."
+    },
+    {
       "domain": "kahlaporzellan.shop",
       "sources": [
         "watchlist-internet.at"
@@ -88859,6 +89012,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-05-26"
+    },
+    {
+      "domain": "kandderstadt.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "kangaltree.com",
@@ -91217,7 +91377,7 @@
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-11-26",
-      "note": "Unter der URL kiezstoff.shop werden Urban Streetware, Retro-Mix Klamotten und Equipment mit St. Pauli-Flair zu günstigen Preisen angeboten. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens, so fehlt der Handelsregistereintrag und eine Telefonnummer. Es gibt zwar diverse Mail-Adressen, aber die Postanschrift ist fraglich. Es ist nicht ersichtlich, wer den Online-Shop wirklich betreibt. Zahlung nur per Kreditkarte und Paypal möglich."
+      "note": "Unter der URL kiezstoff.shop werden Urban Streetware, Retro-Mix Klamotten und Equipment mit Sankt-Pauli-Flair zu günstigen Preisen angeboten. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens, der Handelsregistereintrag und eine Telefonnummer fehlen. Es gibt zwar diverse Mail-Adressen, aber die Postanschrift ist fraglich. Es ist nicht ersichtlich, wer den Online-Shop wirklich betreibt. Zahlung nur per Kreditkarte und Paypal möglich."
     },
     {
       "domain": "kiiserhund.com",
@@ -92163,6 +92323,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-01-27"
+    },
+    {
+      "domain": "kizndderstadttrend.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "kizona-handel.net",
@@ -107136,7 +107303,7 @@
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-12-03",
-      "note": "Auf der Website matratzeca.com wird im weitesten Sinne alles für den Outdoorbereich  zu vermeintlichen Schnäppchenpreisen angeboten. Man findet dort Campingmatratzen, Bekleidung, Schuhe, Koffer, Hocker, Camping-Ersatzteile und Hautpflegeprodukte. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens. Bei den Firmenangaben stimmen weder Telefonnummer noch Firmenanschrift."
+      "note": "Auf der Website matratzeca.com wird im weitesten Sinne alles für den Outdoorbereich zu vermeintlichen Schnäppchenpreisen angeboten. Man findet dort Campingmatratzen, Bekleidung, Schuhe, Koffer, Hocker, Camping-Ersatzteile und Hautpflegeprodukte. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens. Bei den Firmenangaben stimmen weder Telefonnummer noch Firmenanschrift."
     },
     {
       "domain": "matrix-reactor.com",
@@ -107649,6 +107816,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2021-10-29"
+    },
+    {
+      "domain": "mbizsgfm.shop",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-15",
+      "note": "Unter der URL mbizsgfm.shop findet man einen Fake-Shop, der vorgibt der Online-Shop des Discounters Lidl (lidl.de) zu sein.  Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens. Es gibt nur eine fragliche Mail-Adresse, sodass nicht ersichtlich ist, wer den Online-Shop wirklich betreibt."
     },
     {
       "domain": "mbookmy.com",
@@ -112299,14 +112474,6 @@
       "listedSince": "2026-02-28"
     },
     {
-      "domain": "mobeloutletneheim.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Fake-Shops wie mobeloutletneheim.shop liefern nicht oder es kommt nur minderwertige Ware."
-    },
-    {
       "domain": "mobelprada-de.com",
       "sources": [
         "watchlist-internet.at"
@@ -116702,14 +116869,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-02-23"
-    },
-    {
-      "domain": "mytelhandys.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "mytheresashop.top",
@@ -121173,14 +121332,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-01-11"
-    },
-    {
-      "domain": "nordza.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Fake-Shops wie nordza.de liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "norethelabel.com",
@@ -132588,14 +132739,6 @@
       "listedSince": "2026-09-22"
     },
     {
-      "domain": "pellets-anhanger-premium.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Die Verbraucherzentrale warnt vor pellets-anhanger-premium.de."
-    },
-    {
       "domain": "pellets-bei-wolf.com",
       "sources": [
         "watchlist-internet.at"
@@ -132784,14 +132927,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-08-05"
-    },
-    {
-      "domain": "pepestiershop.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "peptet.xyz",
@@ -134885,6 +135020,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-04-03"
+    },
+    {
+      "domain": "pit-stop-parts.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "pit-vipershop.de",
@@ -139067,6 +139209,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "prowerkbedarf-de.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "prowerkparts.com",
       "sources": [
         "watchlist-internet.at"
@@ -139312,14 +139461,6 @@
       "listedSince": "2023-07-07"
     },
     {
-      "domain": "pucaage.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei pucaage.com um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
-    },
-    {
       "domain": "pudnowa.com",
       "sources": [
         "watchlist-internet.at"
@@ -139544,14 +139685,6 @@
       "listedSince": "2021-12-23"
     },
     {
-      "domain": "puppeace.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Die Verbraucherzentrale warnt vor puppeace.de."
-    },
-    {
       "domain": "puppenhauser.com",
       "sources": [
         "watchlist-internet.at"
@@ -139599,14 +139732,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-06-22"
-    },
-    {
-      "domain": "purekaffee.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Auf der Website purekaffee.com wird alles für die Kaffeezubereitung wie Siebträgermaschinen, Espressokocher und mehr zu vermeintlichen Schnäppchenpreisen angeboten. Vorsicht, das Impressum gibt vor, ordentlich zu sein. Aber: Die Telefonnummer ist ungültig, die Umsatzsteuernummer ist falsch und die Postanschrift gibt es nicht. Zwar findet sich auf der Seite eine Mail-Adresse, doch es ist nicht ersichtlich, wer den Shop letztlich betreibt. Zahlung nur per Kreditkarte möglich."
     },
     {
       "domain": "purekicks.de",
@@ -142209,6 +142334,13 @@
       "listedSince": "2026-11-03"
     },
     {
+      "domain": "rasurplus.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "ratandboauae.ae",
       "sources": [
         "watchlist-internet.at"
@@ -142298,6 +142430,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-04-21"
+    },
+    {
+      "domain": "raumregel.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "rauschde.site",
@@ -146948,6 +147087,13 @@
       "listedSince": "2021-08-31"
     },
     {
+      "domain": "road-mate-gear.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "road-vignette.shop",
       "sources": [
         "watchlist-internet.at"
@@ -149033,6 +149179,13 @@
       "listedSince": "2026-09-07"
     },
     {
+      "domain": "ruresole.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "rushcivilizationmorale.com",
       "sources": [
         "watchlist-internet.at"
@@ -149725,8 +149878,8 @@
         "watchlist-internet.at",
         "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-12-03",
-      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
+      "listedSince": "2026-12-04",
+      "note": "Unter der URL sagewerkdumler.com werden Brennholz und Holzpellets angeboten. Achtung, dieser Fake-Shop verwendet bis auf die Telefonnummer die kompletten Impressumsdaten des Unternehmens Sägewerk Dümler GmbH (saegewerk-duemler.de)! Wer den Shop sagewerkdumler.com tatsächlich betreibt, ist nicht ersichtlich."
     },
     {
       "domain": "sahanddh.com",
@@ -165417,6 +165570,13 @@
       "listedSince": "2023-07-19"
     },
     {
+      "domain": "stauden-gaengo.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "stayspicedoutlet.com",
       "sources": [
         "watchlist-internet.at"
@@ -179081,9 +179241,11 @@
     {
       "domain": "tqkfdmzj.shop",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-12-04"
+      "listedSince": "2026-12-04",
+      "note": "Unter der URL tqkfdmzj.shop findet man einen Fakeshop, der vorgibt der Online-Shop des Discounters Lidl (lidl.de) zu sein. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens. Es gibt nur eine fragliche Mail-Adresse und Postanschrift, sodass nicht ersichtlich ist, wer den Online-Shop wirklich betreibt."
     },
     {
       "domain": "tr-handschuho.shop",
@@ -181066,6 +181228,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "turbo-trim.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
     },
     {
       "domain": "turbofy.top",
@@ -193720,6 +193889,13 @@
       "listedSince": "2022-04-15"
     },
     {
+      "domain": "wheel-works-pro.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-15"
+    },
+    {
       "domain": "wheelgearpro.com",
       "sources": [
         "watchlist-internet.at"
@@ -195508,7 +195684,7 @@
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-12-03",
-      "note": "Auf der Website wollewerk.com kann man angeblich günstig Wolle, Stoffe und das nötige Zubehör für Hobby und Handwerk erstehen. Vorsicht, das Impressum ist unvollständig. Es gibt eine Mail-Adresse, eine fraglich Postanschrift und eine ungültige Rufnummer. Vor allem fehlt aber der Handelsregister-Eintrag. Typisches Zeichen für einen Fakeshop, der 2551 Seiten umfassende Kartalog. Darüber hinaus werden Strickkurse der Firma Wollmeisterei mit Warenkorb-Funktion angeboten, auch solche, die bereits stattgefunden haben, zu stark reduzierten Preisen. Es handelt sich hier wohl um eine Nachahmung der Seite \"wollmeisterei.de\"."
+      "note": "Auf der Website wollewerk.com kann man angeblich günstig Wolle, Stoffe und das nötige Zubehör für Hobby und Handwerk erstehen. Vorsicht, das Impressum ist unvollständig. Es gibt eine Mail-Adresse, eine fragliche Postanschrift und eine ungültige Rufnummer. Die Handelsregisternummer des Unternehmensfehlt. Typisches Zeichen für einen Fake-Shop ist der 2.551 Seiten umfassende Katalog. Darüber hinaus werden Strickkurse der Firma Wollmeisterei mit Warenkorb-Funktion angeboten, auch solche, die bereits stattgefunden haben – zu stark reduzierten Preisen. Es handelt sich hier wohl um eine Nachahmung der Seite wollmeisterei.de."
     },
     {
       "domain": "wollhatbitatco.shop",
@@ -198762,7 +198938,7 @@
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-12-03",
-      "note": "Unter der URL zalurexen.com werden angeblich Generatoren, Hochdruckreiniger, Elektrofahrzeuge ohne Strassenzulassung, Bekleidung u.v.m. zu günstigen Preisen verkauft. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens. Es gibt nur ein Kontaktformular, sodass nicht ersichtlich ist, wer den Online-Shop letztlich betreibt. Zahlung nur per Kreditkarte."
+      "note": "Unter der URL zalurexen.com werden angeblich Generatoren, Hochdruckreiniger, Elektrofahrzeuge ohne Straßenzulassung, Bekleidung und vieles mehr zu günstigen Preisen verkauft. Vorsicht, ein ordnungsgemäßes Impressum sucht man vergebens. Es gibt nur ein Kontaktformular, sodass nicht ersichtlich ist, wer den Online-Shop letztlich betreibt. Zahlung nur per Kreditkarte möglich."
     },
     {
       "domain": "zami-gbr.de",
@@ -199732,6 +199908,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-02-28"
+    },
+    {
+      "domain": "zmppt.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-15",
+      "note": "Unter zmppt.com wird ein Sammelsurium an Waren zu vermeintlichen Schnäppchenpreisen angeboten. Neben Süßigkeiten, Fotopapieren und Müllsäcken wird auch Whiskey präsentiert. Sämtliche Warenbeschreibungen sind auf Niederländisch abgefasst. Ein ordnungsgemäßes Impressum sucht man vergebens. Neben einer ungültigen Telefonnummer und einer fraglichen Postanschrift gibt es zwar eine Mail-Adresse, aber es ist nicht ersichtlich, wer den Online-Shop tatsächlich betreibt."
     },
     {
       "domain": "znakoapp.com",
