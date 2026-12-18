@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T11:06:05.159Z",
+  "generatedAt": "2026-12-18T10:41:12.318Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28590,
+  "count": 28593,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -16628,6 +16628,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-07-08"
+    },
+    {
+      "domain": "beloras.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-17"
     },
     {
       "domain": "belqasimnajat.com",
@@ -49548,6 +49555,13 @@
       "listedSince": "2026-01-20"
     },
     {
+      "domain": "emmaitemsztf.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-17"
+    },
+    {
       "domain": "emmajpotts.com",
       "sources": [
         "watchlist-internet.at"
@@ -79221,14 +79235,6 @@
       "listedSince": "2025-09-22"
     },
     {
-      "domain": "homeneext.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-22",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei homeneext.shop um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
-    },
-    {
       "domain": "homenestlyauralab.com",
       "sources": [
         "watchlist-internet.at"
@@ -96280,6 +96286,13 @@
       "listedSince": "2025-10-17"
     },
     {
+      "domain": "lafoliedudiddl.myshopify.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-17"
+    },
+    {
       "domain": "lafsev.myshopify.com",
       "sources": [
         "watchlist-internet.at"
@@ -109414,14 +109427,6 @@
       "listedSince": "2023-11-22"
     },
     {
-      "domain": "meloni2.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-12-04",
-      "note": "Die Verbraucherzentrale warnt vor meloni2.com."
-    },
-    {
       "domain": "melroseangebote.de",
       "sources": [
         "watchlist-internet.at",
@@ -118531,9 +118536,11 @@
     {
       "domain": "netzwerkdirekt.de",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-12-16"
+      "listedSince": "2026-12-16",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "neu-fahrradrabatt.com",
@@ -139773,9 +139780,11 @@
     {
       "domain": "purekaffee.com",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-12-16"
+      "listedSince": "2026-10-22",
+      "note": "Auf der Website purekaffee.com wird alles für die Kaffeezubereitung wie Siebträgermaschinen, Espressokocher und mehr zu vermeintlichen Schnäppchenpreisen angeboten. Vorsicht, das Impressum gibt vor, ordentlich zu sein. Aber: Die Telefonnummer ist ungültig, die Umsatzsteuernummer ist falsch und die Postanschrift gibt es nicht. Zwar findet sich auf der Seite eine Mail-Adresse, doch es ist nicht ersichtlich, wer den Shop letztlich betreibt. Zahlung nur per Kreditkarte möglich."
     },
     {
       "domain": "purekicks.de",
@@ -165023,6 +165032,13 @@
       "listedSince": "2025-01-28"
     },
     {
+      "domain": "squishme.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-17"
+    },
+    {
       "domain": "squraei.com",
       "sources": [
         "watchlist-internet.at"
@@ -182327,6 +182343,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-11-06"
+    },
+    {
+      "domain": "underklan.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-17"
     },
     {
       "domain": "underwearbjornborg.com",
