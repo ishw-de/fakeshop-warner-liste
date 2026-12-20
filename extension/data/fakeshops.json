@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T10:10:36.241Z",
+  "generatedAt": "2026-12-20T10:15:37.872Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28603,
+  "count": 28602,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -78521,14 +78521,6 @@
       "listedSince": "2023-11-03"
     },
     {
-      "domain": "holzliefernexpress.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-09-30",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei holzliefernexpress.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
-    },
-    {
       "domain": "holzlind.com",
       "sources": [
         "watchlist-internet.at"
@@ -79993,9 +79985,11 @@
     {
       "domain": "hortura.de",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-06-12"
+      "listedSince": "2026-06-12",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "horzesshop.top",
