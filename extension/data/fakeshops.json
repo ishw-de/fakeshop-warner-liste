@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T11:35:45.613Z",
+  "generatedAt": "2026-12-24T11:36:29.352Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28677,
+  "count": 28683,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -5116,6 +5116,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-07-15"
+    },
+    {
+      "domain": "alpenkraft1.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
     },
     {
       "domain": "alpenmode.com",
@@ -38579,6 +38586,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "dealsscan.bhutmurr.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
+    },
+    {
       "domain": "dealstennis.com",
       "sources": [
         "watchlist-internet.at"
@@ -40758,6 +40772,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-02"
+    },
+    {
+      "domain": "detter-forst.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
     },
     {
       "domain": "deugears.shop",
@@ -48918,6 +48939,13 @@
       "listedSince": "2023-04-12"
     },
     {
+      "domain": "elektronikschnellenberger.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
+    },
+    {
       "domain": "elektronische-strasse.com",
       "sources": [
         "watchlist-internet.at"
@@ -53832,9 +53860,11 @@
     {
       "domain": "fagusshop.com",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-12-21"
+      "listedSince": "2026-12-21",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "fahertyclothes.com",
@@ -60798,6 +60828,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-07-16"
+    },
+    {
+      "domain": "fravio.net",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
     },
     {
       "domain": "frbimbaw.com",
@@ -78347,6 +78384,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "holidays.lathelyc.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
+    },
+    {
       "domain": "holidayvilla-canaryislands.com",
       "sources": [
         "watchlist-internet.at"
@@ -88901,6 +88945,14 @@
       "listedSince": "2021-03-12"
     },
     {
+      "domain": "kaiser-dresden.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-23",
+      "note": "Der Fakeshop-Finder warnt vor kaiser-dresden.com. Schauen Sie sich die Warnung im Detail an."
+    },
+    {
       "domain": "kaizengulf.com",
       "sources": [
         "watchlist-internet.at"
@@ -89183,6 +89235,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-09-15"
+    },
+    {
+      "domain": "kaminholzfritz.eu",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-23",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "kaminholzgmbh.com",
@@ -94393,9 +94453,11 @@
     {
       "domain": "koncepta-shop.live",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-12-22"
+      "listedSince": "2026-12-22",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "kongoroos.shop",
@@ -98254,14 +98316,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
-    },
-    {
-      "domain": "leagpellts.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Fake-Shops wie leagpellts.de liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "lealbys.com",
@@ -107964,14 +108018,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-05-19"
-    },
-    {
-      "domain": "maxtono.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei maxtono.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "maxtravel.at",
@@ -118424,14 +118470,6 @@
       "listedSince": "2022-03-08"
     },
     {
-      "domain": "ndb-shop.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Der Fakeshop-Finder warnt vor ndb-shop.com. Schauen Sie sich die Warnung im Detail an."
-    },
-    {
       "domain": "ndcida.com",
       "sources": [
         "watchlist-internet.at"
@@ -122267,6 +122305,14 @@
       "listedSince": "2022-03-15"
     },
     {
+      "domain": "novitario.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-23",
+      "note": "Der Fakeshop-Finder warnt vor novitario.com. Schauen Sie sich die Warnung im Detail an."
+    },
+    {
       "domain": "now.illegalstore.xyz",
       "sources": [
         "watchlist-internet.at"
@@ -125072,14 +125118,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-05-25"
-    },
-    {
-      "domain": "oko-heizung.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei oko-heizung.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "okobrennstoffeforstergmbh.com",
@@ -135468,6 +135506,13 @@
       "listedSince": "2022-04-03"
     },
     {
+      "domain": "pistenlotse.eu",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
+    },
+    {
       "domain": "pit-stop-parts.shop",
       "sources": [
         "watchlist-internet.at"
@@ -137412,14 +137457,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-05-24"
-    },
-    {
-      "domain": "portanol.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Fake-Shops wie portanol.shop liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "portaqua.shop",
@@ -147108,6 +147145,14 @@
       "listedSince": "2026-11-25"
     },
     {
+      "domain": "riimtex.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-23",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
+    },
+    {
       "domain": "riiokya.shop",
       "sources": [
         "watchlist-internet.at"
@@ -148294,6 +148339,13 @@
       "listedSince": "2024-09-18"
     },
     {
+      "domain": "rollweg.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-23"
+    },
+    {
       "domain": "rolly-energie.at",
       "sources": [
         "watchlist-internet.at"
@@ -149140,6 +149192,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2021-10-25"
+    },
+    {
+      "domain": "ru-hix.shop",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-23",
+      "note": "Warnung: Dieser Fakeshop wird in Suchmaschinen wie Google oder Bing mit Texten und Produktanzeigen beworben."
     },
     {
       "domain": "rub-guben.de",
@@ -158918,14 +158978,6 @@
       "listedSince": "2025-09-22"
     },
     {
-      "domain": "shopmaniacs-store.myshopify.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-12-09",
-      "note": "Die Verbraucherzentrale warnt vor shopmaniacs-store.myshopify.com."
-    },
-    {
       "domain": "shopmascde.shop",
       "sources": [
         "watchlist-internet.at"
@@ -161468,14 +161520,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
-    },
-    {
-      "domain": "slktggph.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Fake-Shops wie slktggph.shop liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "slndp.com",
@@ -191040,14 +191084,6 @@
       "listedSince": "2026-05-14"
     },
     {
-      "domain": "vuubdofp.shop",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Die Verbraucherzentrale warnt vor vuubdofp.shop."
-    },
-    {
       "domain": "vvexf.shop",
       "sources": [
         "watchlist-internet.at"
@@ -193571,6 +193607,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-10-22"
+    },
+    {
+      "domain": "wellness-kabinen.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-12-23",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "wellness-ostsee.com",
