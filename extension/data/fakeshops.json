@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T11:36:29.352Z",
+  "generatedAt": "2026-12-25T11:39:05.421Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28683,
+  "count": 28682,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -80249,9 +80249,11 @@
     {
       "domain": "hortura.de",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-06-12"
+      "listedSince": "2026-06-12",
+      "note": "Die im Impressum genannte Firmenadresse wurde von einer existierenden Firma kopiert. Diese hat nichts mit dem Fake-Shop zu tun und ist selbst Opfer."
     },
     {
       "domain": "horzesshop.top",
@@ -97320,14 +97322,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-11-20"
-    },
-    {
-      "domain": "lanyera.com",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Es liegen Erkenntnisse vor, dass es sich bei lanyera.com um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "laonardo.com",
@@ -128388,7 +128382,7 @@
       "sources": [
         "watchlist-internet.at"
       ],
-      "listedSince": "2023-01-20"
+      "listedSince": "2026-12-24"
     },
     {
       "domain": "orbalife.com",
