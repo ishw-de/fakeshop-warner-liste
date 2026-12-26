@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T11:39:05.421Z",
+  "generatedAt": "2026-12-26T11:06:32.415Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28682,
+  "count": 28683,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -73865,11 +73865,9 @@
     {
       "domain": "haushalts-fuchs.de",
       "sources": [
-        "watchlist-internet.at",
-        "verbraucherzentrale.de"
+        "watchlist-internet.at"
       ],
-      "listedSince": "2026-05-28",
-      "note": "Webseitenbetreiber telefonisch nicht zu erreichen"
+      "listedSince": "2026-09-17"
     },
     {
       "domain": "haushalts-hit.de",
@@ -97322,6 +97320,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-11-20"
+    },
+    {
+      "domain": "lanyera.com",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-10-30",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei lanyera.com um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "laonardo.com",
