@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T11:18:28.247Z",
+  "generatedAt": "2026-12-28T13:09:59.769Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28683,
+  "count": 28684,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -98316,6 +98316,14 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "leagpellts.de",
+      "sources": [
+        "verbraucherzentrale.de"
+      ],
+      "listedSince": "2026-10-30",
+      "note": "Fake-Shops wie leagpellts.de liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "lealbys.com",
