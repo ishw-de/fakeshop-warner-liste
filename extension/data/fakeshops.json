@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T13:09:59.769Z",
+  "generatedAt": "2026-12-29T12:36:48.773Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28684,
+  "count": 28698,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -5697,6 +5697,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-09"
+    },
+    {
+      "domain": "ambientehaus.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "ambileds.de",
@@ -11460,6 +11467,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-01-31"
+    },
+    {
+      "domain": "auto-kaution.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "auto-moll.at",
@@ -21595,6 +21609,13 @@
       "listedSince": "2022-01-31"
     },
     {
+      "domain": "blumchemie.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
+    },
+    {
       "domain": "blumen-pro.de",
       "sources": [
         "watchlist-internet.at"
@@ -27274,6 +27295,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "campmodekranzideen.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "camponsale.store",
@@ -51930,6 +51958,13 @@
       "listedSince": "2024-02-03"
     },
     {
+      "domain": "eu-nylora.rest",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
+    },
+    {
       "domain": "eu-segway.com",
       "sources": [
         "watchlist-internet.at"
@@ -70882,9 +70917,11 @@
     {
       "domain": "gruenliva.de",
       "sources": [
-        "watchlist-internet.at"
+        "watchlist-internet.at",
+        "verbraucherzentrale.de"
       ],
-      "listedSince": "2026-09-14"
+      "listedSince": "2026-09-14",
+      "note": "Es liegen Erkenntnisse vor, dass es sich bei gruenliva.de um einen Fakeshop handelt. Erfahren Sie Näheres unter dem folgenden Link."
     },
     {
       "domain": "gruenstark.de",
@@ -80236,6 +80273,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-10-29"
+    },
+    {
+      "domain": "hortapalo.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "hortensies.com",
@@ -95595,6 +95639,13 @@
       "listedSince": "2026-06-12"
     },
     {
+      "domain": "kuebelwelt.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
+    },
+    {
       "domain": "kuecheandmore.de",
       "sources": [
         "watchlist-internet.at"
@@ -97428,6 +97479,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "lariven.co.uk",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
+    },
+    {
       "domain": "larorodecor.com",
       "sources": [
         "watchlist-internet.at"
@@ -98316,14 +98374,6 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
-    },
-    {
-      "domain": "leagpellts.de",
-      "sources": [
-        "verbraucherzentrale.de"
-      ],
-      "listedSince": "2026-10-30",
-      "note": "Fake-Shops wie leagpellts.de liefern nicht oder es kommt nur minderwertige Ware."
     },
     {
       "domain": "lealbys.com",
@@ -106052,6 +106102,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "manda24.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
+    },
+    {
       "domain": "mandalaverkauf.shop",
       "sources": [
         "watchlist-internet.at"
@@ -113317,6 +113374,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-07-16"
+    },
+    {
+      "domain": "modelllok.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "modellsupplystore.com",
@@ -121977,6 +122041,13 @@
       "listedSince": "2022-03-06"
     },
     {
+      "domain": "norveta-outlet.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
+    },
+    {
       "domain": "norya.de",
       "sources": [
         "watchlist-internet.at"
@@ -129892,6 +129963,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2025-09-22"
+    },
+    {
+      "domain": "outdoorstil.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "outdoorstorevip.shop",
@@ -145303,6 +145381,13 @@
       "listedSince": "2022-02-17"
     },
     {
+      "domain": "reinhard-hofegger.at",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
+    },
+    {
       "domain": "reinhardorense.at",
       "sources": [
         "watchlist-internet.at"
@@ -160063,6 +160148,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-03-15"
+    },
+    {
+      "domain": "silbarkrift.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "silberkrafto.shop",
@@ -197586,6 +197678,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-03-13"
+    },
+    {
+      "domain": "wzcmmnxr.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-28"
     },
     {
       "domain": "wzdnymoc.shop",
