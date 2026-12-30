@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T12:36:48.773Z",
+  "generatedAt": "2026-12-30T12:00:11.572Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28698,
+  "count": 28727,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -7464,6 +7464,13 @@
       "listedSince": "2023-01-08"
     },
     {
+      "domain": "antiquarkauf.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "antissocialsocialclub.net",
       "sources": [
         "watchlist-internet.at"
@@ -11553,6 +11560,13 @@
       "listedSince": "2025-09-20"
     },
     {
+      "domain": "autogarten.store",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "autogearlabflow.com",
       "sources": [
         "watchlist-internet.at"
@@ -12491,6 +12505,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-03-08"
+    },
+    {
+      "domain": "avenloft.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "avenwood.shop",
@@ -18074,6 +18095,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "bestlearn.sifester.click",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "bestmaher.com",
       "sources": [
         "watchlist-internet.at"
@@ -23260,6 +23288,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "boyostoys.store",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "boyshirtt.com",
       "sources": [
         "watchlist-internet.at"
@@ -23728,6 +23763,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-11-03"
+    },
+    {
+      "domain": "bremerholzkontor.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "bremfeldkredit-kredit.de",
@@ -41706,6 +41748,13 @@
       "listedSince": "2023-11-20"
     },
     {
+      "domain": "dieselrohre.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "dieseoutletus.com",
       "sources": [
         "watchlist-internet.at"
@@ -47679,6 +47728,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-02-25"
+    },
+    {
+      "domain": "efguzh.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "efitious.top",
@@ -53956,6 +54012,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-03-08"
+    },
+    {
+      "domain": "fahrrad-perfektes.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "fahrrad-sparwelt.de",
@@ -62404,6 +62467,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "furniturerus.store",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "furnitureserene.com",
       "sources": [
         "watchlist-internet.at"
@@ -68621,6 +68691,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-08-21"
+    },
+    {
+      "domain": "goldbraun.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "golden-goose.at",
@@ -77187,7 +77264,7 @@
       "sources": [
         "watchlist-internet.at"
       ],
-      "listedSince": "2026-11-04"
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "hillomoonshop.com",
@@ -80970,6 +81047,13 @@
       "listedSince": "2026-10-30"
     },
     {
+      "domain": "hovamelton.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "hovko.store",
       "sources": [
         "watchlist-internet.at"
@@ -81500,6 +81584,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-03-07"
+    },
+    {
+      "domain": "hundeboxrueck.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "hundeladende.com",
@@ -92902,6 +92993,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-10-06"
+    },
+    {
+      "domain": "klangpilot.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "klangplan.net",
@@ -109650,6 +109748,13 @@
       "listedSince": "2025-12-10"
     },
     {
+      "domain": "meintierwelt.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "meinwarenhaus.com",
       "sources": [
         "watchlist-internet.at"
@@ -113054,6 +113159,20 @@
       "listedSince": "2026-08-18"
     },
     {
+      "domain": "mobilierboismassif.com",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
+    },
+    {
+      "domain": "mobilimassicci.com",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
+    },
+    {
       "domain": "mobilixpro.com",
       "sources": [
         "watchlist-internet.at"
@@ -113696,6 +113815,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-04-08"
+    },
+    {
+      "domain": "moebel24.live",
+      "sources": [
+        "trustedshops.de"
+      ],
+      "listedSince": null
     },
     {
       "domain": "moebelaccessoires.com",
@@ -120904,6 +121030,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2024-08-21"
+    },
+    {
+      "domain": "nikotinsalzshop.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "nikshops.top",
@@ -134416,6 +134549,13 @@
       "listedSince": "2026-11-04"
     },
     {
+      "domain": "pfotenraum.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "pfotenzug.com",
       "sources": [
         "watchlist-internet.at"
@@ -142033,6 +142173,13 @@
       "listedSince": "2024-08-31"
     },
     {
+      "domain": "rade-market.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "radelhelden.com",
       "sources": [
         "watchlist-internet.at"
@@ -146100,6 +146247,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-07-13"
+    },
+    {
+      "domain": "reqaci.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "rerems.com",
@@ -154265,6 +154419,13 @@
       ],
       "listedSince": "2026-08-19",
       "note": "Fake-Shops wie schnellenberger-haus.de liefern nicht oder es kommt nur minderwertige Ware."
+    },
+    {
+      "domain": "schnuffelnase.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "schnurrbande.shop",
@@ -165346,6 +165507,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "sportzubehoerwelt.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "spotiifyprimesnova.ct.ws",
       "sources": [
         "watchlist-internet.at"
@@ -169560,6 +169728,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "sularvic.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "suli-bau.at",
@@ -183150,6 +183325,13 @@
       "listedSince": "2024-03-30"
     },
     {
+      "domain": "uniqlo-austria.at",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "uniqlo-osterreich.at",
       "sources": [
         "watchlist-internet.at"
@@ -192349,6 +192531,13 @@
       "listedSince": "2026-03-21"
     },
     {
+      "domain": "wassirkontor.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
+    },
+    {
       "domain": "wassono.myshopify.com",
       "sources": [
         "watchlist-internet.at"
@@ -193609,6 +193798,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-09-01"
+    },
+    {
+      "domain": "weissenfelsreisegepaeck.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "weissformberlin.com",
@@ -196836,6 +197032,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-11-04"
+    },
+    {
+      "domain": "woodvelt.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-29"
     },
     {
       "domain": "woodycoo.shop",
