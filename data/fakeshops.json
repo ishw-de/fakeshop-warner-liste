@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T12:00:11.572Z",
+  "generatedAt": "2026-12-31T12:25:03.460Z",
   "sourceUrls": {
     "watchlist-internet.at": "https://www.watchlist-internet.at/liste-betruegerischer-shops/",
     "trustedshops.de": "https://www.trustedshops.de/fake-shops/",
     "verbraucherzentrale.de": "https://warnung.fakeshop-finder.de/"
   },
-  "count": 28727,
+  "count": 28737,
   "shops": [
     {
       "domain": "0el-preiswert-kaufen.de",
@@ -23887,6 +23887,13 @@
       "listedSince": "2026-01-27"
     },
     {
+      "domain": "brennholz-saeufferer-shop.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
+    },
+    {
       "domain": "brennholz-widmanngmbh.com",
       "sources": [
         "watchlist-internet.at"
@@ -29316,6 +29323,7 @@
     {
       "domain": "cemira.shop",
       "sources": [
+        "watchlist-internet.at",
         "verbraucherzentrale.de"
       ],
       "listedSince": "2026-11-20",
@@ -36880,6 +36888,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-05-03"
+    },
+    {
+      "domain": "dachcamp.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
     },
     {
       "domain": "dachdecker-otto.de",
@@ -75027,13 +75042,6 @@
       "listedSince": "2023-11-03"
     },
     {
-      "domain": "heimvibe.com",
-      "sources": [
-        "watchlist-internet.at"
-      ],
-      "listedSince": "2025-12-20"
-    },
-    {
       "domain": "heimwerk-meister.de",
       "sources": [
         "watchlist-internet.at"
@@ -85872,6 +85880,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-04-20"
+    },
+    {
+      "domain": "jadrelzena.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
     },
     {
       "domain": "jafar-france.fr",
@@ -113138,6 +113153,13 @@
       "listedSince": "2021-10-08"
     },
     {
+      "domain": "mobileakku.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
+    },
+    {
       "domain": "mobilefusspflegerega.de",
       "sources": [
         "watchlist-internet.at"
@@ -137209,6 +137231,13 @@
       "listedSince": "2022-08-17"
     },
     {
+      "domain": "polygor.de",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
+    },
+    {
       "domain": "polymerd.com",
       "sources": [
         "watchlist-internet.at"
@@ -140357,6 +140386,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2022-01-17"
+    },
+    {
+      "domain": "punchfitco.store",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
     },
     {
       "domain": "puniatory.top",
@@ -150649,6 +150685,13 @@
       "listedSince": "2025-09-22"
     },
     {
+      "domain": "safetyundwork.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
+    },
+    {
       "domain": "sagaenterprizes.com",
       "sources": [
         "watchlist-internet.at"
@@ -153352,6 +153395,13 @@
       "listedSince": "2025-05-04"
     },
     {
+      "domain": "saugerauto.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
+    },
+    {
       "domain": "sauna4home.de",
       "sources": [
         "watchlist-internet.at"
@@ -154616,6 +154666,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2026-09-16"
+    },
+    {
+      "domain": "schrauberp.com",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
     },
     {
       "domain": "schraubheld24.de",
@@ -181190,6 +181247,13 @@
       "listedSince": "2023-10-10"
     },
     {
+      "domain": "treubiss.shop",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
+    },
+    {
       "domain": "trevorjewelry.shop",
       "sources": [
         "watchlist-internet.at"
@@ -181671,6 +181735,13 @@
         "watchlist-internet.at"
       ],
       "listedSince": "2023-05-31"
+    },
+    {
+      "domain": "trustytime.me",
+      "sources": [
+        "watchlist-internet.at"
+      ],
+      "listedSince": "2026-12-30"
     },
     {
       "domain": "trustytime888.io",
